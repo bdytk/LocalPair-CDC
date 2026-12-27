@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: MIT
+[package]
+name = "localpair-cdc"
+version = "0.2.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT"
+description = "Local USB/IP serial cable with two CDC-ACM endpoints"
+publish = false
+
+[dependencies]
